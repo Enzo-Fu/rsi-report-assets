@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="418" viewBox="0 0 1000 418" role="img" font-family="PingFang SC,Microsoft YaHei,sans-serif"><title>四组迁移实验的测试得分增量中位数及 95% 置信区间</title><rect width="100%" height="100%" fill="#f7fafb"/>
+<text x="30" y="43" font-size="24" font-weight="650" text-anchor="start" fill="#17374b">50 轮后，测试得分比起点提高了多少？</text>
+<text x="968" y="43" font-size="18" font-weight="500" text-anchor="end" fill="#486478">每组 5 次运行</text>
+<text x="30" y="96" font-size="18" font-weight="450" text-anchor="start" fill="#486478">迁移对象</text>
+<text x="760" y="96" font-size="18" font-weight="500" text-anchor="middle" fill="#486478">中位数</text>
+<text x="899" y="96" font-size="18" font-weight="500" text-anchor="middle" fill="#486478">95% 置信区间</text>
+<path d="M230 116L230 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="230" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.0</text>
+<path d="M297 116L297 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="297" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.1</text>
+<path d="M364 116L364 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="364" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.2</text>
+<path d="M431 116L431 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="431" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.3</text>
+<path d="M498 116L498 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="498" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.4</text>
+<path d="M565 116L565 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="565" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.5</text>
+<path d="M632 116L632 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="632" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.6</text>
+<path d="M699 116L699 351" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="699" y="97" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0.7</text>
+<text x="30" y="151" font-size="19" font-weight="600" text-anchor="start" fill="#486478">均不迁移</text>
+<path d="M230 145L317.1 145" stroke="#486478" stroke-width="3" stroke-linecap="round"/>
+<path d="M230 137L230 153" stroke="#486478" stroke-width="2" stroke-linecap="round"/>
+<path d="M317.1 137L317.1 153" stroke="#486478" stroke-width="2" stroke-linecap="round"/>
+<circle cx="230" cy="145" r="8" fill="#486478"/>
+<text x="760" y="151" font-size="20" font-weight="650" text-anchor="middle" fill="#486478">0.000</text>
+<text x="899" y="151" font-size="18" font-weight="450" text-anchor="middle" fill="#486478">0.000 – 0.130</text>
+<text x="30" y="211" font-size="19" font-weight="600" text-anchor="start" fill="#486478">仅任务 Agent</text>
+<path d="M230 205L605.2 205" stroke="#486478" stroke-width="3" stroke-linecap="round"/>
+<path d="M230 197L230 213" stroke="#486478" stroke-width="2" stroke-linecap="round"/>
+<path d="M605.2 197L605.2 213" stroke="#486478" stroke-width="2" stroke-linecap="round"/>
+<circle cx="297.0" cy="205" r="8" fill="#486478"/>
+<text x="760" y="211" font-size="20" font-weight="650" text-anchor="middle" fill="#486478">0.100</text>
+<text x="899" y="211" font-size="18" font-weight="450" text-anchor="middle" fill="#486478">0.000 – 0.560</text>
+<text x="30" y="271" font-size="19" font-weight="600" text-anchor="start" fill="#007568">仅元 Agent</text>
+<path d="M598.5 265L672.2 265" stroke="#007568" stroke-width="3" stroke-linecap="round"/>
+<path d="M598.5 257L598.5 273" stroke="#007568" stroke-width="2" stroke-linecap="round"/>
+<path d="M672.2 257L672.2 273" stroke="#007568" stroke-width="2" stroke-linecap="round"/>
+<circle cx="645.4" cy="265" r="8" fill="#007568"/>
+<text x="760" y="271" font-size="20" font-weight="650" text-anchor="middle" fill="#007568">0.620</text>
+<text x="899" y="271" font-size="18" font-weight="450" text-anchor="middle" fill="#486478">0.550 – 0.660</text>
+<text x="30" y="331" font-size="19" font-weight="600" text-anchor="start" fill="#007568">两者都迁移</text>
+<path d="M591.8 325L652.1 325" stroke="#007568" stroke-width="3" stroke-linecap="round"/>
+<path d="M591.8 317L591.8 333" stroke="#007568" stroke-width="2" stroke-linecap="round"/>
+<path d="M652.1 317L652.1 333" stroke="#007568" stroke-width="2" stroke-linecap="round"/>
+<circle cx="652.1" cy="325" r="8" fill="#007568"/>
+<text x="760" y="331" font-size="20" font-weight="650" text-anchor="middle" fill="#007568">0.630</text>
+<text x="899" y="331" font-size="18" font-weight="450" text-anchor="middle" fill="#486478">0.540 – 0.630</text>
+<path d="M30 361L967 361" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="395" font-size="18" font-weight="450" text-anchor="start" fill="#486478">圆点表示增量中位数，横线表示置信区间。各组均相对自己的初始版本计算增量。</text></svg>

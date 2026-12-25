@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="411" viewBox="0 0 1000 411" role="img" font-family="PingFang SC,Microsoft YaHei,sans-serif"><title>初始优化器和新版优化器在五项迁移任务上的表现</title><rect width="100%" height="100%" fill="#f7fafb"/>
+<text x="30" y="42" font-size="23" font-weight="650" text-anchor="start" fill="#17374b">优化器改进下游程序后的效用得分</text>
+<circle cx="710" cy="36" r="7" fill="#486478"/>
+<text x="728" y="43" font-size="18" font-weight="550" text-anchor="start" fill="#486478">初始版</text>
+<circle cx="850" cy="36" r="7" fill="#007568"/>
+<text x="868" y="43" font-size="18" font-weight="550" text-anchor="start" fill="#007568">新版</text>
+<path d="M244 103L244 375" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="244" y="87" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">0%</text>
+<path d="M345 103L345 375" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="345" y="87" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">20%</text>
+<path d="M446 103L446 375" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="446" y="87" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">40%</text>
+<path d="M547 103L547 375" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="547" y="87" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">60%</text>
+<path d="M648 103L648 375" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="648" y="87" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">80%</text>
+<path d="M749 103L749 375" stroke="#ccdde2" stroke-width="1" stroke-linecap="round"/>
+<text x="749" y="87" font-size="16" font-weight="400" text-anchor="middle" fill="#486478">100%</text>
+<text x="865" y="87" font-size="17" font-weight="450" text-anchor="middle" fill="#486478">初始版 → 新版</text>
+<text x="30" y="132" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">字符串网格距离</text>
+<path d="M467.715 125L530.335 125" stroke="#81b7aa" stroke-width="4" stroke-linecap="round"/>
+<circle cx="467.715" cy="125" r="6" fill="#486478"/>
+<circle cx="530.335" cy="125" r="6" fill="#007568"/>
+<text x="866" y="132" font-size="19" font-weight="550" text-anchor="middle" fill="#17374b">44.3% → 56.7%</text>
+<text x="30" y="189" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">修正二次分配</text>
+<path d="M348.03 182L355.605 182" stroke="#81b7aa" stroke-width="4" stroke-linecap="round"/>
+<circle cx="348.03" cy="182" r="6" fill="#486478"/>
+<circle cx="355.605" cy="182" r="6" fill="#007568"/>
+<text x="866" y="189" font-size="19" font-weight="550" text-anchor="middle" fill="#17374b">20.6% → 22.1%</text>
+<text x="30" y="246" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">3SAT</text>
+<path d="M351.06 239L623.2549999999999 239" stroke="#81b7aa" stroke-width="4" stroke-linecap="round"/>
+<circle cx="351.06" cy="239" r="6" fill="#486478"/>
+<circle cx="623.2549999999999" cy="239" r="6" fill="#007568"/>
+<text x="866" y="246" font-size="19" font-weight="550" text-anchor="middle" fill="#17374b">21.2% → 75.1%</text>
+<text x="30" y="303" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">最大割</text>
+<path d="M540.435 296L618.71 296" stroke="#81b7aa" stroke-width="4" stroke-linecap="round"/>
+<circle cx="540.435" cy="296" r="6" fill="#486478"/>
+<circle cx="618.71" cy="296" r="6" fill="#007568"/>
+<text x="866" y="303" font-size="19" font-weight="550" text-anchor="middle" fill="#17374b">58.7% → 74.2%</text>
+<text x="30" y="360" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">无噪声奇偶校验</text>
+<path d="M543.4649999999999 353L656.585 353" stroke="#81b7aa" stroke-width="4" stroke-linecap="round"/>
+<circle cx="543.4649999999999" cy="353" r="6" fill="#486478"/>
+<circle cx="656.585" cy="353" r="6" fill="#007568"/>
+<text x="866" y="360" font-size="19" font-weight="550" text-anchor="middle" fill="#17374b">59.3% → 81.7%</text></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="411" viewBox="0 0 1000 411" role="img" font-family="PingFang SC,Microsoft YaHei,sans-serif"><title>改写提示词的效果按生成更优任务提示词的比例评价</title><rect width="100%" height="100%" fill="#f7fafb"/>
+<text x="30" y="45" font-size="24" font-weight="650" text-anchor="start" fill="#17374b">两类提示词各自控制什么？</text>
+<rect x="30" y="66" width="428" height="90" rx="6" fill="#e4eefb"/>
+<text x="50" y="101" font-size="21" font-weight="650" text-anchor="start" fill="#345eab">改写提示词</text>
+<text x="50" y="135" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">规定模型怎么改写任务指令</text>
+<rect x="541" y="66" width="428" height="90" rx="6" fill="#dff3ed"/>
+<text x="561" y="101" font-size="21" font-weight="650" text-anchor="start" fill="#007568">任务提示词</text>
+<text x="561" y="135" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">规定模型怎样解答数学题</text>
+<text x="480" y="121" font-size="30" font-weight="450" text-anchor="start" fill="#486478">→</text>
+<text x="30" y="204" font-size="22" font-weight="650" text-anchor="start" fill="#17374b">GSM8K  实验中三种改写指令的成功比例</text>
+<text x="966" y="204" font-size="17" font-weight="450" text-anchor="end" fill="#486478">分母为各指令的使用次数</text>
+<text x="30" y="256" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">概括并改进原指令</text>
+<rect x="331" y="239" width="535" height="22" rx="6" fill="#e5edf1"/>
+<rect x="331" y="239" width="516.382" height="22" rx="6" fill="#345eab"/>
+<text x="965" y="256" font-size="20" font-weight="650" text-anchor="end" fill="#345eab">24.13%</text>
+<text x="30" y="314" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">把指令拆成简明的短句</text>
+<rect x="331" y="297" width="535" height="22" rx="6" fill="#e5edf1"/>
+<rect x="331" y="297" width="380.92" height="22" rx="6" fill="#345eab"/>
+<text x="965" y="314" font-size="20" font-weight="650" text-anchor="end" fill="#345eab">17.8%</text>
+<text x="30" y="372" font-size="19" font-weight="450" text-anchor="start" fill="#17374b">像给孩子讲课一样解释指令</text>
+<rect x="331" y="355" width="535" height="22" rx="6" fill="#e5edf1"/>
+<rect x="331" y="355" width="346.67999999999995" height="22" rx="6" fill="#345eab"/>
+<text x="965" y="372" font-size="20" font-weight="650" text-anchor="end" fill="#345eab">16.2%</text></svg>
